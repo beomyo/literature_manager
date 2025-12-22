@@ -2,7 +2,7 @@ package com.example.utils;
 
 public class Config {
     // 千问配置
-    public static final String QWEN_API_KEY = "REMOVED_QWEN_API_KEY";
+    public static final String QWEN_API_KEY = "";
     public static final String QWEN_BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1";
     //qwq-plus
     //"qwen-turbo-2024-11-01"; // 前者百万 后者128k token qwen-turbo-2024-09-19//"qwen-plus";
@@ -13,17 +13,17 @@ public class Config {
     public static final String QWEN_DOC_MODEL = "qwen-long";//
 
     // Kimi配置
-    public static final String KIMI_API_KEY = "REMOVED_KIMI_API_KEY";
+    public static final String KIMI_API_KEY = "";
     public static final String KIMI_BASE_URL = "https://api.moonshot.cn/v1";
     public static final String KIMI_MODEL = "moonshot-v1-8k";
     public static final String KIMI_DOC_MODEL = "moonshot-v1-32k";
 
     // DeepSeek配置
-    public static final String DEEPSEEK_API_KEY = "REMOVED_DEEPSEEK_API_KEY";
+    public static final String DEEPSEEK_API_KEY = "";
     public static final String DEEPSEEK_BASE_URL = "https://api.deepseek.com";
     public static final String DEEPSEEK_MODEL = "deepseek-chat";
     //星火配置
-    public static final String SPARK_API_KEY = "REMOVED_SPARK_API_KEY";
+    public static final String SPARK_API_KEY = "";
     public static final String SPARK_BASE_URL = "https://spark-api-open.xf-yun.com/v1";
     public static final String SPARK_MODEL = "lite";//
     //public static final String SPARK_MODEL = "generalv3";//
